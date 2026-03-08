@@ -1,0 +1,21 @@
+import pygame
+
+# colors
+RED = (255, 0, 0)
+DARKER_RED = (140, 0, 0)
+BLUE = (0, 0, 255)
+DARKER_BLUE = (0, 0, 140)
+LIGHT_GRAY = (160, 160, 160)
+GRAY = (100, 100, 100)
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+
+# Button properties
+BUTTON_WIDTH, BUTTON_HEIGHT = 200, 50
+BUTTON_MARGIN = 20
+BUTTON_ALPHA = 0
+BUTTON_SMALL_WIDTH = 50
+
+# Main Settings
+WIDTH, HEIGHT = 1280, 800
+FPS = 60
